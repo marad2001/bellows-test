@@ -23,4 +23,14 @@ mod tests {
     fn counts_uppercase_vowels() {
         assert_eq!(count_vowels("AEIOU"), 5);
     }
+
+    #[test]
+    fn counts_mixed_case_vowels() {
+        assert_eq!(count_vowels("Hello"), 2);
+    }
+
+    #[test]
+    fn no_vowels_returns_zero() {
+        assert_eq!(count_vowels("xyz"), 0);
+    }
 }
